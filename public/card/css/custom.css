@@ -1,0 +1,280 @@
+/*--------------------------- Common css ------------------*/
+.icon-i
+{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    vertical-align: middle;
+    text-align: center;   
+    display:inline-block;
+    font-size: 18px !important;
+}
+
+.icon-label
+{
+    font-size: 18px;
+}
+a:hover
+{
+   text-decoration: none !important;
+}
+.text-profession
+{
+    color: #d5d5d5;
+    font-weight: 500;
+    font-size: 15px;
+}
+.rounded-7
+{
+    border-radius: 7px;
+}
+.rounded-top-7
+{
+    border-radius: 7px;
+}
+.bg-light2
+{
+     background-color: #d5d5d5;
+}
+.border-left-5
+{
+    border-left: 5px solid black;
+    border-color: black;
+}
+
+/*---------------Dark Blue CSS System------------------------*/
+
+/*---------------White Blue CSS System------------------------*/
+.white_blue_background
+{
+    background: -webkit-linear-gradient(top,  #03a9dd,  #03a9dd 60%, white 40%, white);
+}
+.whiteblueicon
+{
+    background-color:#03a9dd;
+}
+
+.whiteblueiconlabel
+{
+    color: #d5d5d5;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+
+/*---------------White dark green CSS System------------------------*/
+.white_green_background
+{
+    background: -webkit-linear-gradient(top,  #28a499,  #28a499 60%, white 40%, white);
+}
+.whitegreenicon
+{
+    background-color:#28a499;
+}
+
+.whitegreeniconlabel
+{
+    color: #d5d5d5;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+
+/*---------------White purpleblack CSS System------------------------*/
+.white_multicolor_background
+{
+    background: -webkit-linear-gradient(top,  #c0aded,  #303030 60%, white 40%, white);
+}
+.whitemulticoloricon
+{
+    background: -webkit-linear-gradient(top,  #c0aded,  #303030 60%, #303030 40%, white);
+}
+
+.whitemulticoloriconlabel
+{
+    color: #303030;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+
+/*---------------White polygonstyle CSS System------------------------*/
+.white_polygonstyle_background
+{
+    background:url(../img/ulitimate.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.whitepolygonstyleicon
+{
+    background: -webkit-linear-gradient(top,  #782a49,  #d72229 60%, #bd282e 40%, white);
+}
+
+.whitepolygonstyleiconlabel
+{
+    color: #303030;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+/*---------------Gray Gray Scale System------------------------*/
+.grayScale_background
+{
+    background:url(../img/grayScale.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.grayScaleicon
+{
+    background: -webkit-linear-gradient(top,  #172025,  #40545f 60%, #5a7885 40%, #121c1e);
+}
+
+.grayScaleiconlabel
+{
+    color: #303030;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+/*---------------Gray Gray Scale System------------------------*/
+.pinkpattern_background
+{
+    background:url(../img/pink_pattern.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.pink_pattern_user
+{
+    background:url(../img/pink_pattern_user.jpg);
+    background-repeat: no-repeat;
+}
+.pinkpatternicon
+{
+    background: -webkit-linear-gradient(top,  #3e3457,  #e82069 60%, #da1c60 40%, #fdfdfd);
+}
+
+.pinkpatterniconlabel
+{
+    color: #e82069;
+    font-weight: 600;
+    font-size: 13px;
+    
+}
+/*---------------3D Scale System------------------------*/
+.threedshade_background
+{
+    background:url(../img/3d-pattern.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.threedshadeicon
+{
+    background: -webkit-linear-gradient(top,  #172025,  #40545f 60%, #5a7885 40%, #121c1e);
+}
+
+.threedshadeiconlabel
+{
+    color: #303030;
+    font-weight: 500;
+    font-size: 13px;
+    
+}
+/*---------------Reder Black Scale System------------------------*/
+.readerBlack_background
+{
+    background:url(../img/redblack.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.rederBlackTopbg
+{
+    background: -webkit-linear-gradient(top,  #d0011a,  #d0011a 60%, #d0011a 40%, black);
+}
+.readerBlackicon
+{
+    background: -webkit-linear-gradient(top,  black,  red 20%, red 60%, black);
+    color:#white !important;
+}
+.background-black
+{
+     background-color: black;
+}
+.text-red
+{
+    color:#d0011a;
+    font-weight: bold;
+}
+
+.readerBlackiconlabel
+{
+    color: white;
+    font-weight: 500;
+    font-size: 13px;
+}
+.rederBlackfooter
+{
+    background: -webkit-linear-gradient(top,  black,  black 30%, #d0011a 70%, #d0011a 100%);
+}
+/*---------------gold Scale System------------------------*/
+.goldshade_background
+{
+    background:url(../img/goldshader.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.gold_text
+{
+    color: #ecd216;
+}
+.gold_black
+{
+    background-color: #ecd216;
+    color:white!important;
+}
+.goldshadeiconlabel
+{
+    color: #d1ba15;
+    font-weight: 500;
+    font-size: 13px;
+}
+.gold-border
+{
+    border: 5px solid #ecd216;
+}
+.gold-border-2
+{
+    border: 2px solid #d1ba15;
+}
+.goldshadeicon
+{
+    background: -webkit-linear-gradient(top,  #ecd216,  #d1ba15 60%, #ecd216 40%, #d1ba15);
+    color:white !important;
+    
+}
+/*---------------white - black Scale System------------------------*/
+.whiteblack_background
+{
+    background:url(../img/whiteback.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.whiteshadeiconlabel
+{
+    color: white;
+    font-weight: 500;
+    font-size: 13px;
+}
+.white-border
+{
+    border: 5px solid white;
+}
+.who-border-2
+{
+    border: 2px solid #d1ba15;
+}
+.white_black
+{
+    background: -webkit-linear-gradient(top,  white,  black 70%, black 30%, white);
+    color:white !important;
+}
+
